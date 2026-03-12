@@ -22,7 +22,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.1.1",
     "@cloudflare/vite-plugin": "1.9.4",
-    "@cloudflare/vitest-pool-workers": "^0.8.53",
+    "@cloudflare/vitest-pool-workers": "^0.8.71",
     "@cloudflare/workers-types": "^4.20250715.0",
     "@tailwindcss/vite": "^4.1.11",
     "@types/node": "^24.0.14",
